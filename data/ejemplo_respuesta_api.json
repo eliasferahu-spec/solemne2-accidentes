@@ -1,0 +1,186 @@
+{
+  "help": "https://datos.gob.cl/api/3/action/help_show?name=datastore_search",
+  "success": true,
+  "result": {
+    "resource_id": "15014f8e-db85-48ea-ae21-e60a7bc15eb9",
+    "fields": [
+      {
+        "id": "_id",
+        "type": "int"
+      },
+      {
+        "id": "Region",
+        "type": "text"
+      },
+      {
+        "id": "Periodo",
+        "type": "text"
+      },
+      {
+        "id": "Origen",
+        "type": "text"
+      },
+      {
+        "id": "Tamano de empresa",
+        "type": "text"
+      },
+      {
+        "id": "Ano",
+        "type": "numeric"
+      },
+      {
+        "id": "Agente del accidente",
+        "type": "text"
+      },
+      {
+        "id": "Forma del accidente",
+        "type": "text"
+      },
+      {
+        "id": "Nacionalidad",
+        "type": "text"
+      },
+      {
+        "id": "Actividad economica (CIIU 2012)",
+        "type": "text"
+      },
+      {
+        "id": "Parte del cuerpo",
+        "type": "text"
+      },
+      {
+        "id": "Organismo administrador",
+        "type": "text"
+      },
+      {
+        "id": "Tramo de edad",
+        "type": "text"
+      },
+      {
+        "id": "Mujer",
+        "type": "numeric"
+      },
+      {
+        "id": "Hombre",
+        "type": "numeric"
+      },
+      {
+        "id": "Sin informacion",
+        "type": "text"
+      },
+      {
+        "id": "Total",
+        "type": "numeric"
+      }
+    ],
+    "records": [
+      {
+        "_id": 1,
+        "Region": "De Antofagasta",
+        "Periodo": "2024-01",
+        "Origen": "Accidentes de trayecto",
+        "Tamano de empresa": "\"1-9\"",
+        "Ano": 2024,
+        "Agente del accidente": "Ambiente de trabajo exterior",
+        "Forma del accidente": "Caída de personas",
+        "Nacionalidad": "Chilena",
+        "Actividad economica (CIIU 2012)": "Actividades de alojamiento y de servicio de comidas",
+        "Parte del cuerpo": "Miembros inferiores",
+        "Organismo administrador": "A.CH.S",
+        "Tramo de edad": "Entre 25 y 34",
+        "Mujer": 1,
+        "Hombre": 0,
+        "Sin informacion": "0",
+        "Total": 1
+      },
+      {
+        "_id": 2,
+        "Region": "De Antofagasta",
+        "Periodo": "2024-01",
+        "Origen": "Accidentes de trayecto",
+        "Tamano de empresa": "\"1-9\"",
+        "Ano": 2024,
+        "Agente del accidente": "Ambiente de trabajo exterior",
+        "Forma del accidente": "Caída de personas",
+        "Nacionalidad": "Chilena",
+        "Actividad economica (CIIU 2012)": "Actividades profesionales, científicas y técnicas",
+        "Parte del cuerpo": "Miembros inferiores",
+        "Organismo administrador": "I.S.L",
+        "Tramo de edad": "Mayor de 65",
+        "Mujer": 1,
+        "Hombre": 0,
+        "Sin informacion": "0",
+        "Total": 1
+      },
+      {
+        "_id": 3,
+        "Region": "De Antofagasta",
+        "Periodo": "2024-01",
+        "Origen": "Accidentes de trayecto",
+        "Tamano de empresa": "\"1-9\"",
+        "Ano": 2024,
+        "Agente del accidente": "Ambiente de trabajo interior",
+        "Forma del accidente": "Caída de personas",
+        "Nacionalidad": "Extranjera",
+        "Actividad economica (CIIU 2012)": "Actividades inmobiliarias",
+        "Parte del cuerpo": "Miembros superiores",
+        "Organismo administrador": "I.S.T",
+        "Tramo de edad": "Entre 55 y 64",
+        "Mujer": 1,
+        "Hombre": 0,
+        "Sin informacion": "0",
+        "Total": 1
+      },
+      {
+        "_id": 4,
+        "Region": "De Antofagasta",
+        "Periodo": "2024-01",
+        "Origen": "Accidentes de trayecto",
+        "Tamano de empresa": "\"1-9\"",
+        "Ano": 2024,
+        "Agente del accidente": "Animales",
+        "Forma del accidente": "Agresiones por animales",
+        "Nacionalidad": "Chilena",
+        "Actividad economica (CIIU 2012)": "Otras actividades de servicios",
+        "Parte del cuerpo": "Miembros inferiores",
+        "Organismo administrador": "I.S.L",
+        "Tramo de edad": "Entre 55 y 64",
+        "Mujer": 1,
+        "Hombre": 0,
+        "Sin informacion": "0",
+        "Total": 1
+      },
+      {
+        "_id": 5,
+        "Region": "De Antofagasta",
+        "Periodo": "2024-01",
+        "Origen": "Accidentes de trayecto",
+        "Tamano de empresa": "\"1-9\"",
+        "Ano": 2024,
+        "Agente del accidente": "Animales",
+        "Forma del accidente": "Agresiones por animales",
+        "Nacionalidad": "Sin Información",
+        "Actividad economica (CIIU 2012)": "Comercio al por mayor y al por menor",
+        "Parte del cuerpo": "Todo el cuerpo o sitios múltiples",
+        "Organismo administrador": "I.S.L",
+        "Tramo de edad": "Entre 35 y 44",
+        "Mujer": 1,
+        "Hombre": 0,
+        "Sin informacion": "0",
+        "Total": 1
+      }
+    ],
+    "filters": {
+      "Region": "De Antofagasta",
+      "Ano": [
+        2024
+      ]
+    },
+    "limit": 5,
+    "total": 6929,
+    "_links": {
+      "start": "...",
+      "next": "..."
+    }
+  }
+}
