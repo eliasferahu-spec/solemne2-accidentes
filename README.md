@@ -1,5 +1,7 @@
 # Accidentes laborales por región · Solemne II
 
+Taller de Programación (FITO9017), Universidad San Sebastián. Fernando Ahumada, Grupo 4.
+
 App web en Streamlit que consulta por GET la API pública de datos.gob.cl, limpia los datos de accidentes del trabajo y de trayecto informados por la SUSESO y los muestra con filtros, indicadores y gráficos.
 
 - Dataset: [Número accidentes del trabajo y de trayecto](https://datos.gob.cl/dataset/numero-accidentes-del-trabajo-y-de-trayecto) (SUSESO, licencia CC BY)
@@ -13,28 +15,30 @@ Ejemplo de consulta:
 https://datos.gob.cl/api/3/action/datastore_search?resource_id=15014f8e-db85-48ea-ae21-e60a7bc15eb9&limit=5&filters={"Region":"De Antofagasta","Ano":[2024]}
 ```
 
+App publicada: https://rgn9lsgsop53torrhhimpq.streamlit.app/
+
 ## Estructura
 
 ```
 solemne2/
-├── app.py                  # interfaz: filtros, KPIs, pestañas            (Integrante 3)
-├── charts.py               # gráficos matplotlib                           (Integrante 3)
-├── processing.py           # limpieza, KPIs, agregaciones                  (Integrante 2)
-├── data_loader.py          # GET a la API, paginación, errores, caché      (Integrante 1)
-├── config.py               # URL, resource_id, timeouts, topes             (Integrante 1)
+├── app.py                  # interfaz: filtros, KPIs, pestañas
+├── charts.py               # gráficos matplotlib
+├── processing.py           # limpieza, KPIs, agregaciones
+├── data_loader.py          # GET a la API, paginación, errores, caché
+├── config.py               # URL, resource_id, timeouts, topes
 ├── data/
 │   ├── respaldo_antofagasta_2021_2026.json.gz   # respaldo si el portal falla
 │   └── ejemplo_respuesta_api.json               # forma de la respuesta de la API
 ├── scripts/
-│   └── actualizar_respaldo.py  # regenera el respaldo desde la API     (Integrante 1)
+│   └── actualizar_respaldo.py  # regenera el respaldo desde la API
 ├── tests/
 │   ├── test_data_loader.py     # simula timeouts, HTTP 500, HTML, paginación
-│   └── test_processing.py      # limpieza y KPIs                        (Integrante 2)
+│   └── test_processing.py      # limpieza y KPIs
 ├── .streamlit/config.toml
 └── requirements.txt
 ```
 
-Cada integrante trabaja en sus archivos y el contrato entre módulos es simple: `data_loader` entrega un DataFrame crudo, `processing` lo devuelve limpio y `charts` recibe tablas ya calculadas.
+El contrato entre módulos es simple: `data_loader` entrega un DataFrame crudo, `processing` lo devuelve limpio y `charts` recibe tablas ya calculadas.
 
 ## Correr en local
 
